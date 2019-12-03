@@ -1,0 +1,1 @@
+Tạp dề tiệm gà nướng kiểu pháp - Gà Ơi Đà Nẵng có nội dung in thật bắt mắt được thiết kế bài bản, có đầu tư cao. Mẫu tạp dề dựa trên 2 tông màu tinh giản là Đen và Trắng tạo nên cảm giác chuyên nghiệp cao. Xem chi tiết tại: https://www.bici.vn/p/tap-de-ga-oi-da-nang.html
