@@ -1,0 +1,1 @@
+Tạp Dề Puma Coffee And Cake Đà Nẵng được làm bằng chất liệu kaki 65/35 màu đen in nội dung màu trắng. Mẫu mà Puma Coffee lựa chọn là mẫu tạp dề loại dài. Cùng tìm hiểu chi tiết tại: https://www.bici.vn/p/tap-de-puma-da-nang.html
