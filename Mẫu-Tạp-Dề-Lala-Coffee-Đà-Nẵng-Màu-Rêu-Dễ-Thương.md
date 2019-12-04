@@ -1,0 +1,1 @@
+Với thiết kế tinh gọn cùng với màu sắc tương đối độc đáo, mẫu đồng phục tạp dề Lala Coffee thực sự đã gây ấn tượng rất trong mắt nhiều khách hàng. Nếu bạn thích thú với mẫu tạp dề này thì cùng xem chi tiết tại:  https://www.bici.vn/p/tap-de-lala-coffee-da-nang.html
