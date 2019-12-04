@@ -1,0 +1,1 @@
+Tạp dề Thiên Phú Garden Đà Nẵng màu nâu được viền túi màu kem vô cùng dễ thương. Nhìn đơn giản nhưng lại rất ấn tượng. Cùng tìm hiểu kỹ hơn về mẫu tạp dề này tại: https://www.bici.vn/p/tap-de-thien-phu-garden-da-nang.html
