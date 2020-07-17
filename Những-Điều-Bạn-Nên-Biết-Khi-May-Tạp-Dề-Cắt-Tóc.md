@@ -1,4 +1,4 @@
-Nếu bạn đang muốn làm đẹp cho đội ngũ nhân viên tiệm tóc của mình bằng những chiếc tạp dề cắt tóc, hãy đọc ngay những thông tin được chia sẻ dưới đây nhé!
+Nếu bạn đang muốn làm đẹp cho đội ngũ nhân viên tiệm tóc của mình bằng những chiếc [tạp dề cắt tóc](https://github.com/dongphucbici/Dongphuctapde/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-Khi-May-T%E1%BA%A1p-D%E1%BB%81-C%E1%BA%AFt-T%C3%B3c) hãy đọc ngay những thông tin được chia sẻ dưới đây nhé!
 
 ## Nhu Cầu May Đồng Phục Tạp Dề Cắt Tóc
 Có thể nói, các đơn vị kinh doanh làm đẹp và dịch vụ nói chung thường đầu tư những chiếc tạp dề cho nhân viên của mình. Những chiếc tạp dề tiện lợi sẽ giúp người mặc bảo vệ cơ thể tránh khỏi những vết bẩn trong quá trình làm việc. Đặc biệt, nhân viên tiệm tóc thường xuyên phải tiếp xúc với thuốc nhuộm, keo nước... nên bám bẩn là điều không thể tránh khỏi.
