@@ -1,4 +1,4 @@
-Đồng phục tạp dề in ấn nội dung theo yêu cầu giúp doanh nghiệp dễ dàng quảng bá hình ảnh của mình, gây ấn tượng rõ ràng và sâu sắc trong tâm trí khách hàng tiềm năng.
+[Đồng phục tạp dề](https://github.com/dongphucbici/Dongphuctapde/wiki/%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-T%E1%BA%A1p-D%E1%BB%81-V%C3%A0-Th%C3%B4ng-Tin-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt) in ấn nội dung theo yêu cầu giúp doanh nghiệp dễ dàng quảng bá hình ảnh của mình, gây ấn tượng rõ ràng và sâu sắc trong tâm trí khách hàng tiềm năng.
 
 ## Đồng Phục Tạp Dề Có Những Loại Nào
 Tùy theo cách cắt may hoặc mục đích sử dụng mà đồng phục tạp dề có thể chia theo những loại khác nhau. Tuy nhiên, để dễ dàng hiểu được các loại tạp dề cơ bản chúng tôi xin giới thiệu đến quý khách hàng 02 dòng tạp dề chính:
